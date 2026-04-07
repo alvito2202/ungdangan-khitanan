@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Khitanan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Poppins',sans-serif; background: url('bawah.png') center/cover fixed; color:#2b7cff; text-align:center; }
+    section { padding:60px 20px; }
+    .hero {
+      background: url('bawah.png') center/cover; /* ganti dengan nama file foto anak */
+      color:white; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center;
+    }
+    .btn { background:#2b7cff; color:white; padding:12px 24px; border:none; border-radius:25px; cursor:pointer; margin-top:20px; }
+    .card { background:white; margin:20px auto; padding:20px; border-radius:12px; max-width:400px; box-shadow:0 4px 10px rgba(238, 236, 236, 0.1); }
+    input, textarea, select { width:90%; padding:10px; margin:10px 0; border-radius:8px; border:1px solid #ccc; }
+  </style>
+</head>
+<body>
+
+  <!-- Opening -->
+  <section class="hero" id="opening">
+    <h1>Undangan Khitanan</h1>
+    <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+    <button class="btn" onclick="openInvite()">Buka Undangan</button>
+  </section>
+
+  <div id="content" style="display:none">
+
+    <!-- Hero -->
+    <section>
+      <img src="paijo.jpeg" alt="Foto Anak" style="width:100%;max-width:300px;border-radius:15px;object-fit:cover;margin-bottom:20px;box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      <h2>Khitanan Ananda</h2>
+      <h1 style="color:#2b7cff;">Albertus novian angga P</h1>
+      <p>Putra dari Bapak andri & Ibu fransiska indriani</p>
+      <p><b>jumat, 08 Mei 2026</b></p>
+    </section>
+
+    <!-- Detail -->
+    <section>
+      <div class="card">
+        <h3>Acara Khitanan</h3>
+        <p>Pukul 09.00 WIB - Selesai</p>
+        <p>Desa Sukoharjo1</p>
+      </div>
+    </section>
+
+    <!-- Maps -->
+    <section>
+      <h3>Lokasi Acara</h3>
+     <a href="https://maps.app.goo.gl/U4tA9J1XbtvgGsLM8" target="_blank" 
+style="display:inline-block;padding:12px 20px;background:#2b7cff;color:white;border-radius:10px;text-decoration:none;margin-top:10px;">
+Buka Lokasi di Google Maps
+</a>
+    </section>
+
+    <!-- RSVP -->
+    <section>
+      <h3>Konfirmasi Kehadiran</h3>
+      <div class="card">
+        <input type="text" placeholder="Nama">
+        <select>
+          <option>Hadir</option>
+          <option>Tidak Hadir</option>
+        </select>
+        <textarea placeholder="Ucapan & Doa"></textarea>
+        <button class="btn">Kirim</button>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section>
+      <h3>Terima Kasih</h3>
+      <p>Merupakan suatu kehormatan bagi kami atas kehadiran dan doa restu Anda</p>
+    </section>
+
+  </div>
+
+  <script>
+    function openInvite() {
+      document.getElementById('opening').style.display = 'none';
+      document.getElementById('content').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
